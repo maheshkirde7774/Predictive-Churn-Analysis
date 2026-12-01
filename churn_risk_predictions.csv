@@ -1,0 +1,801 @@
+CustomerID,Region,SubscriptionType,ContractType,Churn,Predicted_Churn,Churn_Probability,Risk_Tier
+CUST-100001,South,Standard,Month-to-Month,Yes,Yes,0.7056,High Risk
+CUST-100002,South,Basic,Two Year,Yes,No,0.2512,Low Risk
+CUST-100003,South,Basic,One Year,Yes,No,0.2583,Low Risk
+CUST-100004,East,Pro,Month-to-Month,Yes,No,0.4414,Medium Risk
+CUST-100005,North,Pro,Month-to-Month,No,No,0.4005,Medium Risk
+CUST-100006,East,Standard,One Year,No,No,0.2099,Low Risk
+CUST-100007,Central,Pro,Two Year,No,No,0.2399,Low Risk
+CUST-100008,Central,Basic,Month-to-Month,Yes,Yes,0.6843,High Risk
+CUST-100009,South,Standard,Two Year,No,No,0.2597,Low Risk
+CUST-100010,North,Standard,Month-to-Month,Yes,Yes,0.649,Medium Risk
+CUST-100011,Central,Pro,Two Year,No,No,0.1613,Low Risk
+CUST-100012,South,Standard,Month-to-Month,No,Yes,0.5843,Medium Risk
+CUST-100013,West,Standard,One Year,No,No,0.1738,Low Risk
+CUST-100014,West,Standard,Month-to-Month,Yes,Yes,0.529,Medium Risk
+CUST-100015,Central,Basic,Month-to-Month,Yes,Yes,0.5846,Medium Risk
+CUST-100016,West,Standard,Two Year,No,No,0.1818,Low Risk
+CUST-100017,East,Pro,Month-to-Month,Yes,No,0.4238,Medium Risk
+CUST-100018,North,Standard,Month-to-Month,Yes,Yes,0.5159,Medium Risk
+CUST-100019,West,Standard,Month-to-Month,Yes,Yes,0.6624,High Risk
+CUST-100020,West,Basic,Month-to-Month,No,Yes,0.6477,Medium Risk
+CUST-100021,North,Pro,Month-to-Month,Yes,No,0.46,Medium Risk
+CUST-100022,East,Basic,Month-to-Month,Yes,Yes,0.545,Medium Risk
+CUST-100023,East,Pro,Month-to-Month,No,No,0.414,Medium Risk
+CUST-100024,East,Pro,Month-to-Month,No,Yes,0.5393,Medium Risk
+CUST-100025,East,Basic,Two Year,No,No,0.1387,Low Risk
+CUST-100026,Central,Basic,Month-to-Month,No,No,0.3636,Medium Risk
+CUST-100027,North,Standard,Month-to-Month,Yes,Yes,0.6185,Medium Risk
+CUST-100028,North,Pro,Month-to-Month,Yes,Yes,0.5835,Medium Risk
+CUST-100029,Central,Basic,One Year,No,No,0.1782,Low Risk
+CUST-100030,East,Basic,Month-to-Month,No,Yes,0.578,Medium Risk
+CUST-100031,East,Pro,Month-to-Month,Yes,Yes,0.5377,Medium Risk
+CUST-100032,Central,Basic,One Year,No,No,0.1476,Low Risk
+CUST-100033,East,Pro,Month-to-Month,No,Yes,0.5283,Medium Risk
+CUST-100034,North,Pro,Month-to-Month,No,No,0.3796,Medium Risk
+CUST-100035,South,Standard,Month-to-Month,Yes,Yes,0.8014,High Risk
+CUST-100036,West,Basic,Two Year,No,No,0.1946,Low Risk
+CUST-100037,North,Pro,Two Year,No,No,0.1648,Low Risk
+CUST-100038,East,Pro,Month-to-Month,Yes,No,0.4837,Medium Risk
+CUST-100039,North,Basic,Month-to-Month,Yes,Yes,0.6194,Medium Risk
+CUST-100040,East,Standard,Month-to-Month,Yes,Yes,0.5854,Medium Risk
+CUST-100041,South,Basic,Month-to-Month,Yes,Yes,0.6812,High Risk
+CUST-100042,West,Standard,One Year,Yes,No,0.3294,Low Risk
+CUST-100043,North,Pro,Month-to-Month,Yes,No,0.3914,Medium Risk
+CUST-100044,North,Basic,Month-to-Month,No,Yes,0.6174,Medium Risk
+CUST-100045,South,Basic,Month-to-Month,Yes,Yes,0.5344,Medium Risk
+CUST-100046,South,Pro,Month-to-Month,Yes,Yes,0.535,Medium Risk
+CUST-100047,East,Pro,One Year,Yes,No,0.2239,Low Risk
+CUST-100048,North,Standard,Month-to-Month,Yes,Yes,0.5825,Medium Risk
+CUST-100049,West,Basic,Month-to-Month,Yes,Yes,0.5377,Medium Risk
+CUST-100050,South,Basic,One Year,No,No,0.2001,Low Risk
+CUST-100051,West,Pro,Month-to-Month,Yes,Yes,0.5384,Medium Risk
+CUST-100052,South,Pro,Month-to-Month,Yes,Yes,0.7405,High Risk
+CUST-100053,Central,Pro,Month-to-Month,Yes,Yes,0.7105,High Risk
+CUST-100054,North,Basic,Month-to-Month,Yes,Yes,0.507,Medium Risk
+CUST-100055,West,Pro,One Year,No,No,0.1759,Low Risk
+CUST-100056,West,Standard,One Year,Yes,No,0.2481,Low Risk
+CUST-100057,East,Basic,Month-to-Month,Yes,Yes,0.5793,Medium Risk
+CUST-100058,Central,Pro,One Year,No,No,0.1719,Low Risk
+CUST-100059,Central,Standard,One Year,No,No,0.2592,Low Risk
+CUST-100060,East,Pro,One Year,Yes,No,0.1366,Low Risk
+CUST-100061,South,Standard,Two Year,No,No,0.2492,Low Risk
+CUST-100062,Central,Basic,Month-to-Month,Yes,No,0.4401,Medium Risk
+CUST-100063,South,Standard,One Year,Yes,No,0.3015,Low Risk
+CUST-100064,Central,Pro,Two Year,No,No,0.1307,Low Risk
+CUST-100065,North,Basic,Two Year,No,No,0.2166,Low Risk
+CUST-100066,South,Standard,Month-to-Month,Yes,Yes,0.5433,Medium Risk
+CUST-100067,South,Pro,Two Year,No,No,0.1937,Low Risk
+CUST-100068,East,Basic,One Year,No,No,0.2117,Low Risk
+CUST-100069,Central,Standard,One Year,No,No,0.2084,Low Risk
+CUST-100070,East,Basic,Two Year,No,No,0.2488,Low Risk
+CUST-100071,Central,Standard,Month-to-Month,Yes,Yes,0.6655,High Risk
+CUST-100072,South,Standard,Month-to-Month,Yes,Yes,0.7504,High Risk
+CUST-100073,East,Standard,Month-to-Month,No,Yes,0.5113,Medium Risk
+CUST-100074,South,Pro,Month-to-Month,No,Yes,0.6395,Medium Risk
+CUST-100075,East,Standard,Month-to-Month,Yes,Yes,0.6652,High Risk
+CUST-100076,Central,Standard,Month-to-Month,No,No,0.4324,Medium Risk
+CUST-100077,South,Pro,One Year,No,No,0.2506,Low Risk
+CUST-100078,North,Basic,Month-to-Month,Yes,Yes,0.5266,Medium Risk
+CUST-100079,East,Standard,Month-to-Month,Yes,No,0.4592,Medium Risk
+CUST-100080,Central,Pro,Month-to-Month,Yes,No,0.4555,Medium Risk
+CUST-100081,Central,Standard,Month-to-Month,Yes,Yes,0.5233,Medium Risk
+CUST-100082,South,Basic,Month-to-Month,Yes,Yes,0.7931,High Risk
+CUST-100083,North,Pro,Two Year,No,No,0.1241,Low Risk
+CUST-100084,North,Pro,Two Year,No,No,0.1426,Low Risk
+CUST-100085,North,Standard,Month-to-Month,Yes,Yes,0.6744,High Risk
+CUST-100086,South,Basic,Month-to-Month,Yes,Yes,0.6119,Medium Risk
+CUST-100087,East,Pro,Month-to-Month,Yes,Yes,0.6126,Medium Risk
+CUST-100088,East,Standard,Month-to-Month,Yes,Yes,0.6755,High Risk
+CUST-100089,South,Pro,Month-to-Month,Yes,Yes,0.6841,High Risk
+CUST-100090,East,Basic,Two Year,No,No,0.2046,Low Risk
+CUST-100091,North,Pro,One Year,No,No,0.1315,Low Risk
+CUST-100092,South,Standard,One Year,No,No,0.2964,Low Risk
+CUST-100093,West,Basic,One Year,No,No,0.2375,Low Risk
+CUST-100094,North,Pro,Month-to-Month,Yes,Yes,0.7524,High Risk
+CUST-100095,South,Basic,Month-to-Month,No,Yes,0.661,High Risk
+CUST-100096,South,Pro,One Year,No,No,0.2238,Low Risk
+CUST-100097,Central,Pro,One Year,No,No,0.146,Low Risk
+CUST-100098,South,Pro,Month-to-Month,Yes,Yes,0.6156,Medium Risk
+CUST-100099,South,Pro,Month-to-Month,No,Yes,0.7295,High Risk
+CUST-100100,East,Pro,Month-to-Month,No,Yes,0.5103,Medium Risk
+CUST-100101,North,Basic,Month-to-Month,No,Yes,0.6618,High Risk
+CUST-100102,South,Pro,Month-to-Month,No,Yes,0.6406,Medium Risk
+CUST-100103,East,Pro,One Year,Yes,No,0.2292,Low Risk
+CUST-100104,West,Standard,Month-to-Month,Yes,Yes,0.5675,Medium Risk
+CUST-100105,South,Standard,Month-to-Month,No,Yes,0.6646,High Risk
+CUST-100106,East,Basic,Month-to-Month,No,No,0.4896,Medium Risk
+CUST-100107,West,Basic,Month-to-Month,No,Yes,0.572,Medium Risk
+CUST-100108,North,Standard,Month-to-Month,No,No,0.4847,Medium Risk
+CUST-100109,East,Basic,Month-to-Month,Yes,Yes,0.506,Medium Risk
+CUST-100110,South,Standard,Two Year,No,No,0.2194,Low Risk
+CUST-100111,North,Basic,Month-to-Month,No,Yes,0.51,Medium Risk
+CUST-100112,Central,Basic,Month-to-Month,No,No,0.4198,Medium Risk
+CUST-100113,South,Standard,One Year,Yes,No,0.3027,Low Risk
+CUST-100114,South,Pro,Month-to-Month,Yes,Yes,0.6776,High Risk
+CUST-100115,West,Standard,Two Year,No,No,0.18,Low Risk
+CUST-100116,East,Pro,Month-to-Month,Yes,Yes,0.5642,Medium Risk
+CUST-100117,Central,Basic,Two Year,Yes,No,0.1834,Low Risk
+CUST-100118,North,Standard,Month-to-Month,No,Yes,0.5458,Medium Risk
+CUST-100119,Central,Standard,Month-to-Month,No,Yes,0.6984,High Risk
+CUST-100120,East,Pro,Two Year,Yes,No,0.2525,Low Risk
+CUST-100121,South,Pro,Month-to-Month,Yes,Yes,0.7535,High Risk
+CUST-100122,Central,Pro,One Year,No,No,0.2388,Low Risk
+CUST-100123,West,Basic,One Year,No,No,0.1714,Low Risk
+CUST-100124,South,Pro,Two Year,No,No,0.2661,Low Risk
+CUST-100125,East,Basic,Month-to-Month,No,No,0.439,Medium Risk
+CUST-100126,South,Pro,One Year,No,No,0.184,Low Risk
+CUST-100127,East,Basic,Month-to-Month,No,Yes,0.6303,Medium Risk
+CUST-100128,North,Basic,Month-to-Month,No,Yes,0.5539,Medium Risk
+CUST-100129,East,Pro,Month-to-Month,Yes,No,0.4862,Medium Risk
+CUST-100130,South,Pro,Month-to-Month,No,Yes,0.5948,Medium Risk
+CUST-100131,East,Basic,Month-to-Month,Yes,No,0.4862,Medium Risk
+CUST-100132,East,Basic,Month-to-Month,No,Yes,0.6929,High Risk
+CUST-100133,East,Pro,Month-to-Month,Yes,No,0.4686,Medium Risk
+CUST-100134,South,Pro,Month-to-Month,Yes,Yes,0.6969,High Risk
+CUST-100135,East,Pro,Two Year,No,No,0.189,Low Risk
+CUST-100136,West,Basic,Month-to-Month,Yes,No,0.4715,Medium Risk
+CUST-100137,South,Pro,Two Year,Yes,No,0.3503,Medium Risk
+CUST-100138,East,Basic,Two Year,No,No,0.1596,Low Risk
+CUST-100139,South,Standard,Two Year,No,No,0.256,Low Risk
+CUST-100140,South,Pro,Two Year,No,No,0.3465,Low Risk
+CUST-100141,Central,Basic,Month-to-Month,No,No,0.3723,Medium Risk
+CUST-100142,West,Pro,Month-to-Month,No,Yes,0.5298,Medium Risk
+CUST-100143,North,Standard,Month-to-Month,Yes,Yes,0.6574,High Risk
+CUST-100144,North,Standard,Month-to-Month,No,Yes,0.5782,Medium Risk
+CUST-100145,North,Standard,One Year,No,No,0.2523,Low Risk
+CUST-100146,West,Pro,Month-to-Month,Yes,Yes,0.5828,Medium Risk
+CUST-100147,West,Pro,Two Year,No,No,0.309,Low Risk
+CUST-100148,North,Pro,Two Year,No,No,0.1051,Low Risk
+CUST-100149,Central,Basic,Month-to-Month,No,Yes,0.6357,Medium Risk
+CUST-100150,North,Standard,Month-to-Month,Yes,Yes,0.5461,Medium Risk
+CUST-100151,Central,Basic,Two Year,Yes,No,0.1569,Low Risk
+CUST-100152,Central,Pro,Month-to-Month,Yes,Yes,0.5503,Medium Risk
+CUST-100153,South,Basic,One Year,Yes,No,0.2468,Low Risk
+CUST-100154,East,Basic,Month-to-Month,No,Yes,0.6859,High Risk
+CUST-100155,West,Standard,Two Year,No,No,0.2683,Low Risk
+CUST-100156,West,Pro,Month-to-Month,Yes,Yes,0.5348,Medium Risk
+CUST-100157,North,Standard,One Year,No,No,0.23,Low Risk
+CUST-100158,North,Standard,Month-to-Month,No,Yes,0.6469,Medium Risk
+CUST-100159,East,Standard,Month-to-Month,Yes,Yes,0.6713,High Risk
+CUST-100160,West,Basic,Month-to-Month,Yes,Yes,0.5247,Medium Risk
+CUST-100161,East,Basic,Two Year,No,No,0.3205,Low Risk
+CUST-100162,West,Pro,Month-to-Month,No,Yes,0.5158,Medium Risk
+CUST-100163,West,Pro,Month-to-Month,Yes,Yes,0.6356,Medium Risk
+CUST-100164,North,Pro,One Year,No,No,0.1576,Low Risk
+CUST-100165,East,Basic,Two Year,Yes,No,0.2309,Low Risk
+CUST-100166,West,Standard,Month-to-Month,Yes,Yes,0.6017,Medium Risk
+CUST-100167,East,Pro,Two Year,No,No,0.1986,Low Risk
+CUST-100168,South,Basic,One Year,No,No,0.3079,Low Risk
+CUST-100169,East,Standard,Month-to-Month,No,Yes,0.5528,Medium Risk
+CUST-100170,North,Basic,Month-to-Month,No,No,0.4884,Medium Risk
+CUST-100171,West,Standard,Month-to-Month,No,Yes,0.5579,Medium Risk
+CUST-100172,West,Standard,Month-to-Month,No,Yes,0.6975,High Risk
+CUST-100173,North,Standard,Month-to-Month,No,Yes,0.6209,Medium Risk
+CUST-100174,Central,Standard,Two Year,No,No,0.217,Low Risk
+CUST-100175,East,Standard,Month-to-Month,Yes,Yes,0.5739,Medium Risk
+CUST-100176,East,Standard,Month-to-Month,No,Yes,0.5907,Medium Risk
+CUST-100177,North,Standard,Month-to-Month,Yes,Yes,0.6249,Medium Risk
+CUST-100178,East,Basic,Two Year,No,No,0.175,Low Risk
+CUST-100179,East,Basic,Two Year,No,No,0.1332,Low Risk
+CUST-100180,East,Pro,Month-to-Month,No,No,0.4327,Medium Risk
+CUST-100181,Central,Basic,Month-to-Month,Yes,Yes,0.5427,Medium Risk
+CUST-100182,South,Pro,Month-to-Month,Yes,Yes,0.7115,High Risk
+CUST-100183,East,Basic,Two Year,Yes,No,0.2084,Low Risk
+CUST-100184,South,Basic,Two Year,No,No,0.2012,Low Risk
+CUST-100185,East,Pro,One Year,No,No,0.167,Low Risk
+CUST-100186,West,Standard,Two Year,No,No,0.2933,Low Risk
+CUST-100187,East,Standard,Month-to-Month,Yes,Yes,0.6263,Medium Risk
+CUST-100188,East,Basic,One Year,No,No,0.2797,Low Risk
+CUST-100189,West,Pro,Two Year,No,No,0.1153,Low Risk
+CUST-100190,South,Pro,Month-to-Month,No,Yes,0.7032,High Risk
+CUST-100191,East,Standard,Month-to-Month,Yes,Yes,0.6137,Medium Risk
+CUST-100192,North,Pro,Month-to-Month,No,No,0.3179,Low Risk
+CUST-100193,North,Pro,Month-to-Month,No,No,0.4713,Medium Risk
+CUST-100194,East,Pro,One Year,No,No,0.2625,Low Risk
+CUST-100195,Central,Standard,Two Year,No,No,0.2219,Low Risk
+CUST-100196,North,Standard,One Year,No,No,0.203,Low Risk
+CUST-100197,South,Standard,Month-to-Month,Yes,Yes,0.6848,High Risk
+CUST-100198,North,Basic,Month-to-Month,Yes,Yes,0.5726,Medium Risk
+CUST-100199,East,Pro,Two Year,No,No,0.155,Low Risk
+CUST-100200,West,Basic,One Year,Yes,No,0.1681,Low Risk
+CUST-100201,South,Basic,Month-to-Month,Yes,Yes,0.5068,Medium Risk
+CUST-100202,South,Standard,Month-to-Month,No,Yes,0.6929,High Risk
+CUST-100203,South,Pro,Two Year,Yes,No,0.2556,Low Risk
+CUST-100204,East,Pro,One Year,No,No,0.192,Low Risk
+CUST-100205,South,Basic,Two Year,Yes,No,0.241,Low Risk
+CUST-100206,East,Basic,Month-to-Month,Yes,Yes,0.6206,Medium Risk
+CUST-100207,North,Pro,Two Year,No,No,0.1068,Low Risk
+CUST-100208,Central,Basic,One Year,No,No,0.1706,Low Risk
+CUST-100209,Central,Basic,One Year,No,No,0.2105,Low Risk
+CUST-100210,Central,Basic,Two Year,No,No,0.1479,Low Risk
+CUST-100211,West,Standard,Month-to-Month,No,Yes,0.5259,Medium Risk
+CUST-100212,North,Standard,One Year,No,No,0.2439,Low Risk
+CUST-100213,North,Standard,Month-to-Month,No,Yes,0.5633,Medium Risk
+CUST-100214,North,Standard,Month-to-Month,No,Yes,0.6473,Medium Risk
+CUST-100215,South,Standard,One Year,No,No,0.2964,Low Risk
+CUST-100216,Central,Standard,One Year,No,No,0.2133,Low Risk
+CUST-100217,South,Pro,Month-to-Month,Yes,Yes,0.7366,High Risk
+CUST-100218,Central,Basic,Month-to-Month,Yes,No,0.418,Medium Risk
+CUST-100219,East,Standard,One Year,No,No,0.2856,Low Risk
+CUST-100220,West,Standard,Month-to-Month,Yes,Yes,0.5705,Medium Risk
+CUST-100221,Central,Standard,Two Year,No,No,0.1647,Low Risk
+CUST-100222,North,Pro,Month-to-Month,Yes,Yes,0.5217,Medium Risk
+CUST-100223,South,Basic,Month-to-Month,No,Yes,0.553,Medium Risk
+CUST-100224,Central,Pro,Month-to-Month,No,Yes,0.6248,Medium Risk
+CUST-100225,South,Standard,Month-to-Month,Yes,Yes,0.684,High Risk
+CUST-100226,East,Pro,Month-to-Month,Yes,No,0.41,Medium Risk
+CUST-100227,Central,Standard,Two Year,No,No,0.191,Low Risk
+CUST-100228,West,Pro,One Year,No,No,0.2239,Low Risk
+CUST-100229,West,Standard,Month-to-Month,Yes,Yes,0.5445,Medium Risk
+CUST-100230,Central,Standard,Month-to-Month,Yes,Yes,0.6991,High Risk
+CUST-100231,Central,Pro,Two Year,No,No,0.1987,Low Risk
+CUST-100232,West,Pro,Month-to-Month,Yes,Yes,0.5447,Medium Risk
+CUST-100233,South,Standard,Month-to-Month,No,Yes,0.5547,Medium Risk
+CUST-100234,West,Standard,Two Year,No,No,0.1877,Low Risk
+CUST-100235,East,Basic,Month-to-Month,Yes,No,0.4955,Medium Risk
+CUST-100236,Central,Pro,Two Year,Yes,No,0.2579,Low Risk
+CUST-100237,North,Basic,Month-to-Month,Yes,Yes,0.5887,Medium Risk
+CUST-100238,East,Basic,Month-to-Month,Yes,Yes,0.552,Medium Risk
+CUST-100239,West,Standard,Month-to-Month,No,Yes,0.5031,Medium Risk
+CUST-100240,West,Standard,Two Year,No,No,0.167,Low Risk
+CUST-100241,Central,Pro,Two Year,No,No,0.2852,Low Risk
+CUST-100242,North,Pro,Month-to-Month,No,No,0.4627,Medium Risk
+CUST-100243,North,Pro,Month-to-Month,Yes,Yes,0.5218,Medium Risk
+CUST-100244,South,Standard,Month-to-Month,No,Yes,0.6422,Medium Risk
+CUST-100245,West,Basic,Month-to-Month,No,No,0.4722,Medium Risk
+CUST-100246,East,Standard,One Year,No,No,0.173,Low Risk
+CUST-100247,Central,Basic,Month-to-Month,Yes,Yes,0.7323,High Risk
+CUST-100248,South,Basic,Month-to-Month,Yes,Yes,0.5787,Medium Risk
+CUST-100249,East,Basic,Month-to-Month,Yes,Yes,0.6178,Medium Risk
+CUST-100250,South,Basic,Month-to-Month,Yes,Yes,0.6372,Medium Risk
+CUST-100251,South,Pro,Two Year,No,No,0.176,Low Risk
+CUST-100252,East,Standard,Month-to-Month,Yes,Yes,0.7009,High Risk
+CUST-100253,West,Basic,Month-to-Month,No,Yes,0.5156,Medium Risk
+CUST-100254,West,Basic,One Year,No,No,0.1294,Low Risk
+CUST-100255,Central,Standard,One Year,No,No,0.3018,Low Risk
+CUST-100256,North,Basic,Two Year,Yes,No,0.1769,Low Risk
+CUST-100257,East,Standard,Two Year,Yes,No,0.2,Low Risk
+CUST-100258,West,Standard,Month-to-Month,Yes,Yes,0.644,Medium Risk
+CUST-100259,West,Standard,Month-to-Month,Yes,No,0.4591,Medium Risk
+CUST-100260,Central,Pro,One Year,Yes,No,0.3617,Medium Risk
+CUST-100261,East,Basic,Month-to-Month,Yes,Yes,0.5904,Medium Risk
+CUST-100262,East,Standard,Month-to-Month,Yes,Yes,0.6967,High Risk
+CUST-100263,East,Pro,Month-to-Month,No,Yes,0.5788,Medium Risk
+CUST-100264,East,Standard,One Year,No,No,0.2296,Low Risk
+CUST-100265,Central,Basic,Month-to-Month,Yes,Yes,0.578,Medium Risk
+CUST-100266,Central,Standard,One Year,No,No,0.2998,Low Risk
+CUST-100267,North,Basic,One Year,No,No,0.1561,Low Risk
+CUST-100268,South,Standard,Month-to-Month,Yes,Yes,0.701,High Risk
+CUST-100269,West,Standard,One Year,Yes,No,0.2097,Low Risk
+CUST-100270,Central,Pro,Month-to-Month,Yes,Yes,0.5075,Medium Risk
+CUST-100271,Central,Standard,One Year,No,No,0.1974,Low Risk
+CUST-100272,Central,Pro,One Year,No,No,0.1723,Low Risk
+CUST-100273,West,Pro,Month-to-Month,Yes,No,0.3569,Medium Risk
+CUST-100274,West,Basic,One Year,No,No,0.2066,Low Risk
+CUST-100275,Central,Basic,Month-to-Month,Yes,No,0.4641,Medium Risk
+CUST-100276,South,Pro,Month-to-Month,Yes,Yes,0.552,Medium Risk
+CUST-100277,Central,Basic,Month-to-Month,Yes,Yes,0.6723,High Risk
+CUST-100278,South,Standard,Month-to-Month,No,Yes,0.5024,Medium Risk
+CUST-100279,North,Basic,Two Year,No,No,0.1894,Low Risk
+CUST-100280,West,Pro,Two Year,Yes,No,0.1954,Low Risk
+CUST-100281,Central,Basic,Month-to-Month,Yes,Yes,0.7108,High Risk
+CUST-100282,North,Standard,One Year,Yes,No,0.3041,Low Risk
+CUST-100283,Central,Standard,Month-to-Month,No,Yes,0.6723,High Risk
+CUST-100284,Central,Pro,Month-to-Month,Yes,Yes,0.7048,High Risk
+CUST-100285,East,Standard,Month-to-Month,No,Yes,0.6561,High Risk
+CUST-100286,Central,Basic,One Year,No,No,0.1733,Low Risk
+CUST-100287,North,Pro,Month-to-Month,Yes,Yes,0.5395,Medium Risk
+CUST-100288,West,Basic,Month-to-Month,No,Yes,0.5526,Medium Risk
+CUST-100289,North,Pro,One Year,No,No,0.162,Low Risk
+CUST-100290,Central,Standard,Month-to-Month,No,Yes,0.5159,Medium Risk
+CUST-100291,Central,Pro,Two Year,No,No,0.1555,Low Risk
+CUST-100292,West,Standard,Two Year,No,No,0.2779,Low Risk
+CUST-100293,North,Standard,Two Year,No,No,0.1062,Low Risk
+CUST-100294,South,Basic,One Year,Yes,No,0.3881,Medium Risk
+CUST-100295,North,Pro,Month-to-Month,No,Yes,0.6396,Medium Risk
+CUST-100296,Central,Pro,Two Year,No,No,0.1328,Low Risk
+CUST-100297,North,Pro,One Year,No,No,0.1652,Low Risk
+CUST-100298,East,Pro,One Year,No,No,0.2119,Low Risk
+CUST-100299,East,Standard,One Year,No,No,0.2591,Low Risk
+CUST-100300,North,Standard,Month-to-Month,No,No,0.454,Medium Risk
+CUST-100301,South,Standard,One Year,No,No,0.2654,Low Risk
+CUST-100302,North,Basic,Month-to-Month,No,No,0.4521,Medium Risk
+CUST-100303,South,Pro,Month-to-Month,No,Yes,0.7337,High Risk
+CUST-100304,South,Pro,One Year,No,No,0.2519,Low Risk
+CUST-100305,East,Basic,Month-to-Month,Yes,Yes,0.6072,Medium Risk
+CUST-100306,East,Basic,One Year,No,No,0.1384,Low Risk
+CUST-100307,South,Standard,Month-to-Month,Yes,Yes,0.6545,High Risk
+CUST-100308,South,Basic,One Year,No,No,0.2874,Low Risk
+CUST-100309,South,Basic,Month-to-Month,Yes,Yes,0.5952,Medium Risk
+CUST-100310,East,Basic,Month-to-Month,No,Yes,0.5833,Medium Risk
+CUST-100311,South,Basic,Two Year,No,No,0.2212,Low Risk
+CUST-100312,West,Pro,One Year,No,No,0.2645,Low Risk
+CUST-100313,East,Standard,Two Year,Yes,No,0.1941,Low Risk
+CUST-100314,West,Pro,Month-to-Month,Yes,Yes,0.5671,Medium Risk
+CUST-100315,North,Pro,Month-to-Month,No,Yes,0.5654,Medium Risk
+CUST-100316,West,Basic,Month-to-Month,Yes,No,0.4224,Medium Risk
+CUST-100317,South,Standard,Month-to-Month,No,Yes,0.8003,High Risk
+CUST-100318,Central,Pro,Month-to-Month,No,Yes,0.5892,Medium Risk
+CUST-100319,North,Basic,One Year,No,No,0.1775,Low Risk
+CUST-100320,East,Pro,Month-to-Month,No,Yes,0.5782,Medium Risk
+CUST-100321,North,Pro,Month-to-Month,No,Yes,0.5101,Medium Risk
+CUST-100322,North,Standard,One Year,No,No,0.2662,Low Risk
+CUST-100323,North,Pro,One Year,No,No,0.1738,Low Risk
+CUST-100324,West,Pro,One Year,No,No,0.218,Low Risk
+CUST-100325,North,Basic,One Year,No,No,0.1832,Low Risk
+CUST-100326,North,Standard,Month-to-Month,Yes,Yes,0.7168,High Risk
+CUST-100327,East,Standard,One Year,No,No,0.1388,Low Risk
+CUST-100328,West,Basic,One Year,No,No,0.2017,Low Risk
+CUST-100329,North,Pro,Two Year,No,No,0.1276,Low Risk
+CUST-100330,East,Pro,One Year,Yes,No,0.1273,Low Risk
+CUST-100331,Central,Standard,One Year,No,No,0.3614,Medium Risk
+CUST-100332,North,Basic,One Year,Yes,No,0.1322,Low Risk
+CUST-100333,East,Pro,One Year,No,No,0.1665,Low Risk
+CUST-100334,North,Pro,Month-to-Month,No,No,0.4663,Medium Risk
+CUST-100335,Central,Standard,Two Year,No,No,0.1971,Low Risk
+CUST-100336,North,Basic,One Year,No,No,0.3342,Low Risk
+CUST-100337,East,Pro,Month-to-Month,No,No,0.3927,Medium Risk
+CUST-100338,East,Basic,One Year,No,No,0.1747,Low Risk
+CUST-100339,East,Pro,Month-to-Month,No,Yes,0.5069,Medium Risk
+CUST-100340,Central,Standard,One Year,No,No,0.3024,Low Risk
+CUST-100341,North,Basic,One Year,No,No,0.1704,Low Risk
+CUST-100342,West,Standard,Two Year,Yes,No,0.2546,Low Risk
+CUST-100343,South,Basic,Two Year,No,No,0.2734,Low Risk
+CUST-100344,South,Pro,Month-to-Month,No,Yes,0.5787,Medium Risk
+CUST-100345,West,Pro,Month-to-Month,Yes,Yes,0.6024,Medium Risk
+CUST-100346,South,Basic,One Year,No,No,0.1832,Low Risk
+CUST-100347,West,Standard,Month-to-Month,No,Yes,0.6148,Medium Risk
+CUST-100348,South,Basic,Month-to-Month,Yes,Yes,0.6367,Medium Risk
+CUST-100349,West,Pro,Month-to-Month,Yes,Yes,0.5862,Medium Risk
+CUST-100350,North,Basic,Two Year,No,No,0.2062,Low Risk
+CUST-100351,East,Standard,Two Year,No,No,0.2365,Low Risk
+CUST-100352,West,Standard,One Year,No,No,0.1563,Low Risk
+CUST-100353,West,Standard,Two Year,No,No,0.2355,Low Risk
+CUST-100354,East,Basic,Two Year,No,No,0.2716,Low Risk
+CUST-100355,East,Pro,Two Year,No,No,0.1465,Low Risk
+CUST-100356,East,Basic,Month-to-Month,No,Yes,0.5111,Medium Risk
+CUST-100357,North,Standard,Two Year,No,No,0.1296,Low Risk
+CUST-100358,South,Standard,Month-to-Month,No,Yes,0.562,Medium Risk
+CUST-100359,South,Pro,Two Year,No,No,0.2136,Low Risk
+CUST-100360,North,Basic,Month-to-Month,Yes,Yes,0.6166,Medium Risk
+CUST-100361,South,Basic,Two Year,No,No,0.291,Low Risk
+CUST-100362,North,Standard,Month-to-Month,No,Yes,0.5664,Medium Risk
+CUST-100363,West,Standard,Two Year,No,No,0.2611,Low Risk
+CUST-100364,South,Standard,Month-to-Month,No,Yes,0.8138,High Risk
+CUST-100365,South,Standard,Month-to-Month,No,Yes,0.7724,High Risk
+CUST-100366,North,Basic,Month-to-Month,Yes,Yes,0.6727,High Risk
+CUST-100367,West,Basic,One Year,No,No,0.1671,Low Risk
+CUST-100368,East,Pro,Month-to-Month,Yes,Yes,0.6371,Medium Risk
+CUST-100369,West,Basic,Month-to-Month,Yes,Yes,0.5489,Medium Risk
+CUST-100370,East,Basic,Month-to-Month,Yes,Yes,0.5148,Medium Risk
+CUST-100371,South,Basic,Month-to-Month,Yes,No,0.467,Medium Risk
+CUST-100372,South,Pro,Month-to-Month,No,Yes,0.6766,High Risk
+CUST-100373,West,Standard,Month-to-Month,Yes,Yes,0.5236,Medium Risk
+CUST-100374,South,Basic,Two Year,No,No,0.1607,Low Risk
+CUST-100375,West,Standard,One Year,No,No,0.2664,Low Risk
+CUST-100376,North,Standard,Month-to-Month,Yes,Yes,0.5222,Medium Risk
+CUST-100377,Central,Pro,Month-to-Month,Yes,Yes,0.5318,Medium Risk
+CUST-100378,West,Standard,One Year,No,No,0.1806,Low Risk
+CUST-100379,North,Basic,One Year,Yes,No,0.1855,Low Risk
+CUST-100380,East,Standard,Month-to-Month,No,Yes,0.671,High Risk
+CUST-100381,West,Pro,Month-to-Month,Yes,Yes,0.6839,High Risk
+CUST-100382,South,Standard,Month-to-Month,Yes,Yes,0.8038,High Risk
+CUST-100383,Central,Pro,Month-to-Month,Yes,Yes,0.6089,Medium Risk
+CUST-100384,East,Basic,Month-to-Month,No,Yes,0.5776,Medium Risk
+CUST-100385,South,Pro,Month-to-Month,Yes,Yes,0.7151,High Risk
+CUST-100386,North,Pro,Month-to-Month,Yes,No,0.4411,Medium Risk
+CUST-100387,South,Basic,Month-to-Month,No,Yes,0.6477,Medium Risk
+CUST-100388,Central,Standard,Month-to-Month,Yes,Yes,0.5799,Medium Risk
+CUST-100389,East,Basic,One Year,Yes,No,0.3567,Medium Risk
+CUST-100390,West,Basic,Month-to-Month,No,Yes,0.6209,Medium Risk
+CUST-100391,South,Basic,Month-to-Month,No,Yes,0.7764,High Risk
+CUST-100392,West,Pro,Two Year,No,No,0.1916,Low Risk
+CUST-100393,South,Pro,One Year,No,No,0.2267,Low Risk
+CUST-100394,Central,Basic,Two Year,Yes,No,0.228,Low Risk
+CUST-100395,East,Standard,Month-to-Month,Yes,Yes,0.7217,High Risk
+CUST-100396,West,Basic,One Year,No,No,0.2124,Low Risk
+CUST-100397,North,Pro,One Year,Yes,No,0.1936,Low Risk
+CUST-100398,West,Basic,One Year,No,No,0.2354,Low Risk
+CUST-100399,South,Pro,Month-to-Month,No,Yes,0.6218,Medium Risk
+CUST-100400,East,Basic,Month-to-Month,Yes,Yes,0.647,Medium Risk
+CUST-100401,Central,Standard,Month-to-Month,No,Yes,0.5862,Medium Risk
+CUST-100402,South,Pro,Month-to-Month,Yes,Yes,0.6761,High Risk
+CUST-100403,Central,Pro,One Year,Yes,No,0.3113,Low Risk
+CUST-100404,West,Basic,Month-to-Month,No,No,0.4982,Medium Risk
+CUST-100405,West,Standard,Month-to-Month,Yes,No,0.4942,Medium Risk
+CUST-100406,Central,Standard,Two Year,Yes,No,0.2358,Low Risk
+CUST-100407,East,Basic,Month-to-Month,No,Yes,0.6225,Medium Risk
+CUST-100408,Central,Basic,Month-to-Month,Yes,No,0.3753,Medium Risk
+CUST-100409,East,Basic,One Year,No,No,0.1688,Low Risk
+CUST-100410,North,Pro,Two Year,No,No,0.2405,Low Risk
+CUST-100411,East,Standard,Month-to-Month,Yes,Yes,0.6272,Medium Risk
+CUST-100412,Central,Basic,Two Year,No,No,0.2996,Low Risk
+CUST-100413,West,Standard,One Year,No,No,0.1994,Low Risk
+CUST-100414,North,Pro,Month-to-Month,No,Yes,0.5128,Medium Risk
+CUST-100415,South,Standard,Month-to-Month,No,Yes,0.635,Medium Risk
+CUST-100416,East,Standard,Two Year,No,No,0.1951,Low Risk
+CUST-100417,Central,Pro,Month-to-Month,Yes,Yes,0.6439,Medium Risk
+CUST-100418,East,Standard,Month-to-Month,Yes,Yes,0.6436,Medium Risk
+CUST-100419,South,Pro,Month-to-Month,Yes,Yes,0.7255,High Risk
+CUST-100420,West,Basic,Two Year,No,No,0.166,Low Risk
+CUST-100421,West,Pro,Month-to-Month,No,No,0.3845,Medium Risk
+CUST-100422,East,Basic,One Year,No,No,0.1981,Low Risk
+CUST-100423,West,Basic,Month-to-Month,Yes,Yes,0.5144,Medium Risk
+CUST-100424,South,Standard,Month-to-Month,Yes,Yes,0.8167,High Risk
+CUST-100425,North,Basic,Month-to-Month,Yes,No,0.4333,Medium Risk
+CUST-100426,South,Standard,Month-to-Month,No,Yes,0.7207,High Risk
+CUST-100427,East,Pro,Month-to-Month,Yes,No,0.4641,Medium Risk
+CUST-100428,North,Pro,Month-to-Month,No,No,0.4971,Medium Risk
+CUST-100429,West,Basic,Month-to-Month,Yes,Yes,0.7329,High Risk
+CUST-100430,Central,Basic,One Year,Yes,No,0.2549,Low Risk
+CUST-100431,West,Pro,One Year,No,No,0.3512,Medium Risk
+CUST-100432,East,Pro,Month-to-Month,Yes,Yes,0.5554,Medium Risk
+CUST-100433,East,Basic,Month-to-Month,Yes,No,0.4539,Medium Risk
+CUST-100434,Central,Standard,One Year,Yes,No,0.3116,Low Risk
+CUST-100435,West,Basic,One Year,No,No,0.2418,Low Risk
+CUST-100436,East,Standard,Two Year,No,No,0.1709,Low Risk
+CUST-100437,East,Basic,One Year,No,No,0.1657,Low Risk
+CUST-100438,Central,Basic,Month-to-Month,No,Yes,0.6361,Medium Risk
+CUST-100439,East,Basic,Month-to-Month,No,Yes,0.7314,High Risk
+CUST-100440,West,Standard,Two Year,No,No,0.2443,Low Risk
+CUST-100441,South,Basic,Month-to-Month,No,Yes,0.6518,High Risk
+CUST-100442,North,Standard,Month-to-Month,No,Yes,0.5871,Medium Risk
+CUST-100443,East,Pro,Month-to-Month,Yes,Yes,0.6827,High Risk
+CUST-100444,Central,Standard,Two Year,No,No,0.2344,Low Risk
+CUST-100445,East,Standard,Month-to-Month,No,Yes,0.5429,Medium Risk
+CUST-100446,East,Basic,One Year,No,No,0.2379,Low Risk
+CUST-100447,North,Basic,One Year,No,No,0.1706,Low Risk
+CUST-100448,Central,Basic,One Year,No,No,0.1344,Low Risk
+CUST-100449,West,Standard,Month-to-Month,No,No,0.4689,Medium Risk
+CUST-100450,West,Standard,One Year,No,No,0.3216,Low Risk
+CUST-100451,South,Basic,Month-to-Month,No,Yes,0.6763,High Risk
+CUST-100452,West,Standard,Two Year,No,No,0.2671,Low Risk
+CUST-100453,West,Basic,Month-to-Month,No,Yes,0.5179,Medium Risk
+CUST-100454,North,Basic,Month-to-Month,Yes,Yes,0.7047,High Risk
+CUST-100455,South,Standard,Month-to-Month,Yes,Yes,0.6915,High Risk
+CUST-100456,Central,Standard,Month-to-Month,No,Yes,0.5658,Medium Risk
+CUST-100457,East,Basic,Month-to-Month,Yes,Yes,0.6237,Medium Risk
+CUST-100458,West,Basic,Month-to-Month,No,No,0.3887,Medium Risk
+CUST-100459,West,Pro,One Year,Yes,No,0.2581,Low Risk
+CUST-100460,Central,Standard,Month-to-Month,Yes,Yes,0.6129,Medium Risk
+CUST-100461,North,Pro,One Year,Yes,No,0.1589,Low Risk
+CUST-100462,West,Standard,One Year,No,No,0.2073,Low Risk
+CUST-100463,North,Basic,One Year,No,No,0.214,Low Risk
+CUST-100464,East,Pro,Month-to-Month,Yes,No,0.4741,Medium Risk
+CUST-100465,South,Standard,One Year,No,No,0.2428,Low Risk
+CUST-100466,Central,Standard,Month-to-Month,Yes,Yes,0.6227,Medium Risk
+CUST-100467,East,Pro,Month-to-Month,Yes,Yes,0.5239,Medium Risk
+CUST-100468,Central,Pro,Month-to-Month,Yes,Yes,0.5946,Medium Risk
+CUST-100469,South,Pro,Month-to-Month,Yes,Yes,0.6964,High Risk
+CUST-100470,West,Pro,Month-to-Month,No,No,0.4764,Medium Risk
+CUST-100471,West,Pro,Two Year,No,No,0.2765,Low Risk
+CUST-100472,Central,Basic,Month-to-Month,Yes,Yes,0.6072,Medium Risk
+CUST-100473,Central,Basic,Month-to-Month,Yes,Yes,0.6092,Medium Risk
+CUST-100474,East,Standard,One Year,No,No,0.2307,Low Risk
+CUST-100475,South,Basic,Month-to-Month,Yes,Yes,0.7215,High Risk
+CUST-100476,Central,Pro,One Year,Yes,No,0.2069,Low Risk
+CUST-100477,South,Standard,Month-to-Month,Yes,Yes,0.7796,High Risk
+CUST-100478,West,Pro,Month-to-Month,No,No,0.4479,Medium Risk
+CUST-100479,West,Basic,Month-to-Month,Yes,No,0.4354,Medium Risk
+CUST-100480,West,Basic,Month-to-Month,Yes,Yes,0.5242,Medium Risk
+CUST-100481,East,Standard,Two Year,No,No,0.2623,Low Risk
+CUST-100482,North,Pro,Month-to-Month,No,Yes,0.5454,Medium Risk
+CUST-100483,Central,Basic,One Year,No,No,0.2394,Low Risk
+CUST-100484,Central,Basic,Month-to-Month,Yes,Yes,0.6129,Medium Risk
+CUST-100485,West,Pro,Month-to-Month,No,No,0.4604,Medium Risk
+CUST-100486,South,Standard,Month-to-Month,Yes,Yes,0.7175,High Risk
+CUST-100487,South,Standard,Month-to-Month,Yes,Yes,0.6819,High Risk
+CUST-100488,South,Standard,One Year,Yes,No,0.3781,Medium Risk
+CUST-100489,West,Basic,Two Year,No,No,0.1925,Low Risk
+CUST-100490,South,Standard,One Year,No,No,0.3428,Low Risk
+CUST-100491,South,Standard,Month-to-Month,Yes,Yes,0.7135,High Risk
+CUST-100492,Central,Standard,One Year,No,No,0.3369,Low Risk
+CUST-100493,West,Standard,Month-to-Month,Yes,Yes,0.7015,High Risk
+CUST-100494,North,Pro,Month-to-Month,No,Yes,0.5054,Medium Risk
+CUST-100495,South,Standard,Two Year,No,No,0.2561,Low Risk
+CUST-100496,Central,Pro,One Year,No,No,0.3299,Low Risk
+CUST-100497,Central,Basic,Month-to-Month,No,No,0.4238,Medium Risk
+CUST-100498,Central,Basic,Month-to-Month,No,Yes,0.646,Medium Risk
+CUST-100499,East,Pro,Two Year,No,No,0.2446,Low Risk
+CUST-100500,Central,Basic,Two Year,No,No,0.2306,Low Risk
+CUST-100501,East,Standard,One Year,No,No,0.2974,Low Risk
+CUST-100502,East,Basic,One Year,No,No,0.3176,Low Risk
+CUST-100503,Central,Pro,Month-to-Month,No,Yes,0.5349,Medium Risk
+CUST-100504,South,Basic,One Year,Yes,No,0.2394,Low Risk
+CUST-100505,East,Pro,Month-to-Month,No,No,0.4343,Medium Risk
+CUST-100506,North,Standard,Two Year,Yes,No,0.2711,Low Risk
+CUST-100507,North,Pro,Month-to-Month,Yes,No,0.4787,Medium Risk
+CUST-100508,West,Basic,Month-to-Month,Yes,No,0.4214,Medium Risk
+CUST-100509,Central,Basic,Month-to-Month,Yes,Yes,0.6968,High Risk
+CUST-100510,Central,Pro,Month-to-Month,Yes,Yes,0.6777,High Risk
+CUST-100511,South,Standard,Two Year,No,No,0.352,Medium Risk
+CUST-100512,Central,Standard,One Year,Yes,No,0.2469,Low Risk
+CUST-100513,East,Pro,Month-to-Month,No,Yes,0.5526,Medium Risk
+CUST-100514,West,Standard,Month-to-Month,No,Yes,0.68,High Risk
+CUST-100515,Central,Basic,One Year,Yes,No,0.1385,Low Risk
+CUST-100516,North,Pro,Two Year,No,No,0.1556,Low Risk
+CUST-100517,North,Basic,Two Year,No,No,0.1753,Low Risk
+CUST-100518,West,Basic,One Year,No,No,0.1808,Low Risk
+CUST-100519,South,Basic,Month-to-Month,Yes,Yes,0.662,High Risk
+CUST-100520,North,Basic,One Year,No,No,0.1779,Low Risk
+CUST-100521,Central,Standard,One Year,No,No,0.2626,Low Risk
+CUST-100522,South,Standard,Month-to-Month,Yes,Yes,0.6582,High Risk
+CUST-100523,North,Standard,Month-to-Month,No,No,0.4271,Medium Risk
+CUST-100524,South,Standard,Month-to-Month,Yes,Yes,0.827,High Risk
+CUST-100525,South,Basic,One Year,No,No,0.2153,Low Risk
+CUST-100526,Central,Pro,Two Year,Yes,No,0.1159,Low Risk
+CUST-100527,West,Basic,Month-to-Month,No,Yes,0.5729,Medium Risk
+CUST-100528,Central,Standard,One Year,Yes,No,0.1562,Low Risk
+CUST-100529,West,Basic,Month-to-Month,No,Yes,0.5748,Medium Risk
+CUST-100530,South,Standard,One Year,Yes,No,0.3677,Medium Risk
+CUST-100531,East,Basic,One Year,No,No,0.1826,Low Risk
+CUST-100532,Central,Basic,Month-to-Month,Yes,No,0.4964,Medium Risk
+CUST-100533,West,Basic,Two Year,No,No,0.1628,Low Risk
+CUST-100534,Central,Pro,One Year,No,No,0.2314,Low Risk
+CUST-100535,North,Standard,Month-to-Month,Yes,Yes,0.7246,High Risk
+CUST-100536,Central,Pro,One Year,No,No,0.2219,Low Risk
+CUST-100537,North,Pro,Month-to-Month,Yes,Yes,0.6604,High Risk
+CUST-100538,East,Standard,One Year,No,No,0.3005,Low Risk
+CUST-100539,Central,Basic,Month-to-Month,Yes,No,0.4585,Medium Risk
+CUST-100540,South,Pro,One Year,No,No,0.2588,Low Risk
+CUST-100541,North,Basic,Month-to-Month,No,Yes,0.5881,Medium Risk
+CUST-100542,South,Pro,Month-to-Month,No,Yes,0.506,Medium Risk
+CUST-100543,East,Standard,Month-to-Month,Yes,No,0.478,Medium Risk
+CUST-100544,South,Standard,One Year,No,No,0.4037,Medium Risk
+CUST-100545,South,Basic,Month-to-Month,Yes,Yes,0.6972,High Risk
+CUST-100546,North,Pro,Month-to-Month,No,Yes,0.5495,Medium Risk
+CUST-100547,West,Standard,One Year,Yes,No,0.3182,Low Risk
+CUST-100548,South,Basic,Two Year,No,No,0.461,Medium Risk
+CUST-100549,West,Standard,One Year,No,No,0.235,Low Risk
+CUST-100550,South,Basic,One Year,No,No,0.3186,Low Risk
+CUST-100551,South,Standard,Month-to-Month,No,No,0.4843,Medium Risk
+CUST-100552,North,Pro,Month-to-Month,No,No,0.4716,Medium Risk
+CUST-100553,East,Pro,Month-to-Month,No,No,0.3707,Medium Risk
+CUST-100554,North,Standard,Two Year,No,No,0.2204,Low Risk
+CUST-100555,East,Pro,Month-to-Month,Yes,Yes,0.6785,High Risk
+CUST-100556,West,Pro,Two Year,No,No,0.2258,Low Risk
+CUST-100557,South,Basic,One Year,No,No,0.4097,Medium Risk
+CUST-100558,South,Standard,One Year,Yes,No,0.414,Medium Risk
+CUST-100559,West,Pro,One Year,No,No,0.19,Low Risk
+CUST-100560,East,Pro,Month-to-Month,No,Yes,0.6954,High Risk
+CUST-100561,East,Basic,One Year,No,No,0.1616,Low Risk
+CUST-100562,South,Basic,One Year,Yes,No,0.4297,Medium Risk
+CUST-100563,Central,Basic,Two Year,No,No,0.2438,Low Risk
+CUST-100564,South,Pro,Month-to-Month,Yes,Yes,0.5343,Medium Risk
+CUST-100565,South,Pro,Two Year,No,No,0.3406,Low Risk
+CUST-100566,East,Pro,Two Year,No,No,0.2176,Low Risk
+CUST-100567,South,Standard,Month-to-Month,Yes,Yes,0.5406,Medium Risk
+CUST-100568,South,Basic,Two Year,No,No,0.3585,Medium Risk
+CUST-100569,North,Basic,One Year,No,No,0.214,Low Risk
+CUST-100570,East,Standard,Month-to-Month,Yes,No,0.4543,Medium Risk
+CUST-100571,East,Pro,Month-to-Month,Yes,No,0.4619,Medium Risk
+CUST-100572,South,Pro,Month-to-Month,No,Yes,0.5704,Medium Risk
+CUST-100573,South,Basic,Month-to-Month,No,Yes,0.6959,High Risk
+CUST-100574,South,Basic,Month-to-Month,Yes,Yes,0.7442,High Risk
+CUST-100575,West,Standard,Two Year,No,No,0.1914,Low Risk
+CUST-100576,East,Pro,Two Year,No,No,0.2438,Low Risk
+CUST-100577,East,Basic,Two Year,No,No,0.1047,Low Risk
+CUST-100578,South,Standard,One Year,No,No,0.2274,Low Risk
+CUST-100579,West,Basic,Two Year,No,No,0.2051,Low Risk
+CUST-100580,Central,Pro,Month-to-Month,No,Yes,0.5339,Medium Risk
+CUST-100581,North,Basic,Month-to-Month,Yes,Yes,0.6554,High Risk
+CUST-100582,North,Standard,One Year,No,No,0.1953,Low Risk
+CUST-100583,South,Basic,Month-to-Month,Yes,Yes,0.6299,Medium Risk
+CUST-100584,South,Standard,Month-to-Month,Yes,Yes,0.6447,Medium Risk
+CUST-100585,North,Standard,Month-to-Month,Yes,Yes,0.6651,High Risk
+CUST-100586,North,Standard,One Year,No,No,0.2358,Low Risk
+CUST-100587,West,Basic,Month-to-Month,Yes,Yes,0.5996,Medium Risk
+CUST-100588,South,Pro,Month-to-Month,No,Yes,0.6636,High Risk
+CUST-100589,Central,Standard,Month-to-Month,Yes,Yes,0.6008,Medium Risk
+CUST-100590,East,Basic,One Year,Yes,No,0.2031,Low Risk
+CUST-100591,North,Standard,Two Year,No,No,0.2138,Low Risk
+CUST-100592,West,Pro,Two Year,Yes,No,0.2233,Low Risk
+CUST-100593,South,Pro,One Year,Yes,No,0.3676,Medium Risk
+CUST-100594,South,Pro,One Year,No,No,0.2299,Low Risk
+CUST-100595,North,Standard,One Year,No,No,0.1836,Low Risk
+CUST-100596,South,Standard,Month-to-Month,No,Yes,0.5786,Medium Risk
+CUST-100597,North,Pro,One Year,No,No,0.2075,Low Risk
+CUST-100598,Central,Standard,Month-to-Month,No,Yes,0.5551,Medium Risk
+CUST-100599,East,Pro,Month-to-Month,Yes,No,0.4336,Medium Risk
+CUST-100600,North,Standard,Two Year,Yes,No,0.2,Low Risk
+CUST-100601,South,Basic,Month-to-Month,Yes,Yes,0.6086,Medium Risk
+CUST-100602,North,Basic,One Year,Yes,No,0.2997,Low Risk
+CUST-100603,Central,Standard,One Year,No,No,0.228,Low Risk
+CUST-100604,South,Pro,Month-to-Month,Yes,Yes,0.6103,Medium Risk
+CUST-100605,West,Standard,One Year,No,No,0.258,Low Risk
+CUST-100606,East,Standard,One Year,No,No,0.3192,Low Risk
+CUST-100607,Central,Basic,Month-to-Month,Yes,Yes,0.5629,Medium Risk
+CUST-100608,North,Pro,Month-to-Month,Yes,No,0.4745,Medium Risk
+CUST-100609,South,Basic,Month-to-Month,Yes,Yes,0.7224,High Risk
+CUST-100610,East,Standard,Two Year,No,No,0.2376,Low Risk
+CUST-100611,South,Basic,Month-to-Month,No,Yes,0.6559,High Risk
+CUST-100612,North,Standard,One Year,Yes,No,0.1293,Low Risk
+CUST-100613,East,Basic,Month-to-Month,No,Yes,0.5246,Medium Risk
+CUST-100614,North,Basic,Month-to-Month,No,Yes,0.5422,Medium Risk
+CUST-100615,North,Standard,Month-to-Month,No,Yes,0.6477,Medium Risk
+CUST-100616,North,Basic,Month-to-Month,Yes,Yes,0.6073,Medium Risk
+CUST-100617,West,Pro,Month-to-Month,Yes,Yes,0.5003,Medium Risk
+CUST-100618,East,Standard,Month-to-Month,Yes,No,0.4944,Medium Risk
+CUST-100619,South,Basic,Month-to-Month,No,Yes,0.6789,High Risk
+CUST-100620,Central,Pro,Month-to-Month,No,No,0.434,Medium Risk
+CUST-100621,East,Pro,Month-to-Month,Yes,Yes,0.6643,High Risk
+CUST-100622,West,Basic,Month-to-Month,Yes,Yes,0.691,High Risk
+CUST-100623,West,Basic,Two Year,No,No,0.2387,Low Risk
+CUST-100624,North,Standard,One Year,No,No,0.2399,Low Risk
+CUST-100625,North,Pro,One Year,No,No,0.2118,Low Risk
+CUST-100626,North,Basic,Two Year,No,No,0.148,Low Risk
+CUST-100627,South,Pro,Two Year,Yes,No,0.2569,Low Risk
+CUST-100628,North,Standard,Month-to-Month,No,Yes,0.6064,Medium Risk
+CUST-100629,East,Standard,Two Year,Yes,No,0.1371,Low Risk
+CUST-100630,East,Basic,Month-to-Month,Yes,No,0.4497,Medium Risk
+CUST-100631,North,Pro,Month-to-Month,Yes,Yes,0.6222,Medium Risk
+CUST-100632,North,Standard,Month-to-Month,Yes,No,0.4753,Medium Risk
+CUST-100633,West,Basic,Month-to-Month,Yes,Yes,0.5728,Medium Risk
+CUST-100634,West,Pro,One Year,No,No,0.2001,Low Risk
+CUST-100635,North,Standard,Month-to-Month,Yes,Yes,0.5693,Medium Risk
+CUST-100636,West,Basic,One Year,No,No,0.1463,Low Risk
+CUST-100637,North,Basic,Two Year,No,No,0.2086,Low Risk
+CUST-100638,South,Basic,Month-to-Month,Yes,Yes,0.7023,High Risk
+CUST-100639,West,Standard,Month-to-Month,Yes,Yes,0.5913,Medium Risk
+CUST-100640,Central,Basic,Month-to-Month,No,No,0.3973,Medium Risk
+CUST-100641,East,Pro,Month-to-Month,No,No,0.3135,Low Risk
+CUST-100642,East,Pro,Two Year,Yes,No,0.3063,Low Risk
+CUST-100643,Central,Standard,Month-to-Month,No,Yes,0.5328,Medium Risk
+CUST-100644,South,Pro,One Year,No,No,0.2782,Low Risk
+CUST-100645,East,Standard,Month-to-Month,No,Yes,0.6628,High Risk
+CUST-100646,North,Basic,One Year,No,No,0.2533,Low Risk
+CUST-100647,West,Basic,Month-to-Month,No,No,0.3626,Medium Risk
+CUST-100648,North,Basic,Month-to-Month,No,No,0.4698,Medium Risk
+CUST-100649,East,Standard,One Year,No,No,0.1876,Low Risk
+CUST-100650,West,Standard,Month-to-Month,Yes,Yes,0.6591,High Risk
+CUST-100651,East,Basic,One Year,No,No,0.1446,Low Risk
+CUST-100652,Central,Pro,One Year,No,No,0.1485,Low Risk
+CUST-100653,South,Pro,One Year,Yes,No,0.2038,Low Risk
+CUST-100654,South,Pro,One Year,Yes,No,0.3119,Low Risk
+CUST-100655,Central,Basic,Month-to-Month,No,Yes,0.5746,Medium Risk
+CUST-100656,West,Pro,Month-to-Month,No,Yes,0.7214,High Risk
+CUST-100657,East,Basic,One Year,No,No,0.1671,Low Risk
+CUST-100658,East,Basic,One Year,No,No,0.2444,Low Risk
+CUST-100659,West,Basic,Month-to-Month,No,Yes,0.6022,Medium Risk
+CUST-100660,South,Basic,One Year,No,No,0.3018,Low Risk
+CUST-100661,West,Basic,One Year,No,No,0.2582,Low Risk
+CUST-100662,Central,Standard,Two Year,No,No,0.3389,Low Risk
+CUST-100663,Central,Standard,Two Year,No,No,0.4054,Medium Risk
+CUST-100664,South,Basic,One Year,No,No,0.2332,Low Risk
+CUST-100665,West,Pro,One Year,No,No,0.2045,Low Risk
+CUST-100666,South,Pro,One Year,No,No,0.2991,Low Risk
+CUST-100667,West,Basic,Month-to-Month,No,Yes,0.7143,High Risk
+CUST-100668,West,Pro,Two Year,No,No,0.2245,Low Risk
+CUST-100669,North,Basic,Month-to-Month,Yes,No,0.4901,Medium Risk
+CUST-100670,West,Standard,One Year,Yes,No,0.2466,Low Risk
+CUST-100671,South,Standard,Month-to-Month,Yes,Yes,0.5819,Medium Risk
+CUST-100672,Central,Pro,Month-to-Month,Yes,Yes,0.5255,Medium Risk
+CUST-100673,West,Pro,Month-to-Month,Yes,Yes,0.5426,Medium Risk
+CUST-100674,East,Pro,Month-to-Month,No,No,0.4348,Medium Risk
+CUST-100675,South,Standard,Month-to-Month,Yes,Yes,0.7744,High Risk
+CUST-100676,East,Standard,Two Year,No,No,0.3053,Low Risk
+CUST-100677,South,Basic,Month-to-Month,No,Yes,0.5129,Medium Risk
+CUST-100678,West,Pro,Month-to-Month,No,Yes,0.577,Medium Risk
+CUST-100679,East,Standard,Two Year,No,No,0.1771,Low Risk
+CUST-100680,South,Pro,Month-to-Month,Yes,No,0.477,Medium Risk
+CUST-100681,East,Basic,One Year,No,No,0.1726,Low Risk
+CUST-100682,East,Standard,One Year,No,No,0.1506,Low Risk
+CUST-100683,East,Pro,Month-to-Month,Yes,Yes,0.5517,Medium Risk
+CUST-100684,North,Pro,One Year,No,No,0.1183,Low Risk
+CUST-100685,East,Standard,Month-to-Month,Yes,Yes,0.6588,High Risk
+CUST-100686,South,Pro,Two Year,No,No,0.2118,Low Risk
+CUST-100687,East,Basic,Month-to-Month,Yes,Yes,0.5559,Medium Risk
+CUST-100688,East,Standard,Month-to-Month,Yes,Yes,0.5138,Medium Risk
+CUST-100689,South,Pro,Month-to-Month,Yes,Yes,0.5312,Medium Risk
+CUST-100690,South,Pro,One Year,Yes,No,0.2318,Low Risk
+CUST-100691,Central,Standard,Month-to-Month,No,Yes,0.6984,High Risk
+CUST-100692,South,Basic,Month-to-Month,Yes,Yes,0.5814,Medium Risk
+CUST-100693,Central,Basic,Month-to-Month,No,Yes,0.7036,High Risk
+CUST-100694,North,Standard,Two Year,No,No,0.1956,Low Risk
+CUST-100695,West,Standard,One Year,No,No,0.3454,Low Risk
+CUST-100696,Central,Basic,Two Year,No,No,0.297,Low Risk
+CUST-100697,Central,Pro,Month-to-Month,No,Yes,0.6373,Medium Risk
+CUST-100698,North,Standard,One Year,No,No,0.2663,Low Risk
+CUST-100699,West,Basic,Two Year,Yes,No,0.2158,Low Risk
+CUST-100700,North,Basic,Month-to-Month,Yes,Yes,0.6013,Medium Risk
+CUST-100701,South,Standard,Month-to-Month,Yes,Yes,0.554,Medium Risk
+CUST-100702,West,Pro,Month-to-Month,Yes,Yes,0.5802,Medium Risk
+CUST-100703,Central,Standard,Month-to-Month,Yes,Yes,0.6546,High Risk
+CUST-100704,South,Standard,Month-to-Month,Yes,Yes,0.7559,High Risk
+CUST-100705,West,Basic,Month-to-Month,No,No,0.4451,Medium Risk
+CUST-100706,North,Standard,Month-to-Month,Yes,Yes,0.5128,Medium Risk
+CUST-100707,South,Pro,Month-to-Month,Yes,Yes,0.7125,High Risk
+CUST-100708,Central,Standard,Month-to-Month,Yes,Yes,0.5824,Medium Risk
+CUST-100709,West,Standard,One Year,Yes,No,0.2352,Low Risk
+CUST-100710,North,Standard,Month-to-Month,No,Yes,0.7268,High Risk
+CUST-100711,West,Pro,Month-to-Month,Yes,No,0.4193,Medium Risk
+CUST-100712,North,Pro,One Year,No,No,0.1608,Low Risk
+CUST-100713,East,Standard,One Year,No,No,0.2591,Low Risk
+CUST-100714,South,Standard,One Year,No,No,0.2522,Low Risk
+CUST-100715,North,Basic,Month-to-Month,No,No,0.4812,Medium Risk
+CUST-100716,South,Basic,Month-to-Month,Yes,Yes,0.7387,High Risk
+CUST-100717,Central,Basic,Two Year,Yes,No,0.1805,Low Risk
+CUST-100718,West,Basic,One Year,No,No,0.2143,Low Risk
+CUST-100719,North,Basic,One Year,No,No,0.1986,Low Risk
+CUST-100720,East,Standard,Two Year,No,No,0.1816,Low Risk
+CUST-100721,South,Basic,Month-to-Month,Yes,Yes,0.6752,High Risk
+CUST-100722,North,Basic,One Year,Yes,No,0.2431,Low Risk
+CUST-100723,West,Standard,Month-to-Month,Yes,Yes,0.5575,Medium Risk
+CUST-100724,Central,Pro,Month-to-Month,Yes,No,0.4351,Medium Risk
+CUST-100725,Central,Pro,Month-to-Month,Yes,Yes,0.7343,High Risk
+CUST-100726,West,Basic,One Year,No,No,0.1598,Low Risk
+CUST-100727,North,Basic,One Year,No,No,0.1791,Low Risk
+CUST-100728,Central,Basic,One Year,No,No,0.142,Low Risk
+CUST-100729,North,Standard,One Year,No,No,0.3743,Medium Risk
+CUST-100730,West,Pro,One Year,No,No,0.2007,Low Risk
+CUST-100731,Central,Standard,Month-to-Month,No,Yes,0.5563,Medium Risk
+CUST-100732,East,Basic,One Year,No,No,0.2027,Low Risk
+CUST-100733,South,Pro,Two Year,No,No,0.3416,Low Risk
+CUST-100734,North,Basic,One Year,Yes,No,0.2507,Low Risk
+CUST-100735,South,Pro,One Year,No,No,0.2044,Low Risk
+CUST-100736,Central,Basic,Two Year,No,No,0.1791,Low Risk
+CUST-100737,North,Basic,Month-to-Month,No,No,0.3265,Low Risk
+CUST-100738,East,Pro,Month-to-Month,No,Yes,0.6192,Medium Risk
+CUST-100739,West,Basic,Month-to-Month,Yes,Yes,0.5783,Medium Risk
+CUST-100740,Central,Basic,One Year,No,No,0.2053,Low Risk
+CUST-100741,North,Pro,Month-to-Month,Yes,No,0.367,Medium Risk
+CUST-100742,South,Standard,One Year,No,No,0.2187,Low Risk
+CUST-100743,West,Standard,Two Year,No,No,0.155,Low Risk
+CUST-100744,Central,Standard,Two Year,No,No,0.2093,Low Risk
+CUST-100745,East,Basic,One Year,No,No,0.2041,Low Risk
+CUST-100746,Central,Pro,Two Year,No,No,0.2225,Low Risk
+CUST-100747,East,Standard,Two Year,Yes,No,0.232,Low Risk
+CUST-100748,South,Pro,Month-to-Month,No,Yes,0.5943,Medium Risk
+CUST-100749,North,Pro,Month-to-Month,No,No,0.3479,Low Risk
+CUST-100750,East,Standard,Two Year,Yes,No,0.2244,Low Risk
+CUST-100751,South,Pro,Month-to-Month,Yes,Yes,0.6284,Medium Risk
+CUST-100752,South,Basic,One Year,No,No,0.3253,Low Risk
+CUST-100753,South,Pro,Month-to-Month,No,Yes,0.5727,Medium Risk
+CUST-100754,East,Standard,Two Year,No,No,0.2659,Low Risk
+CUST-100755,North,Basic,Two Year,No,No,0.1852,Low Risk
+CUST-100756,South,Pro,One Year,Yes,No,0.2833,Low Risk
+CUST-100757,Central,Standard,Month-to-Month,No,No,0.4889,Medium Risk
+CUST-100758,East,Basic,One Year,Yes,No,0.1766,Low Risk
+CUST-100759,North,Pro,Month-to-Month,Yes,Yes,0.5217,Medium Risk
+CUST-100760,South,Basic,Two Year,No,No,0.2571,Low Risk
+CUST-100761,East,Standard,Month-to-Month,Yes,No,0.486,Medium Risk
+CUST-100762,North,Standard,Month-to-Month,No,Yes,0.6426,Medium Risk
+CUST-100763,North,Basic,One Year,No,No,0.2469,Low Risk
+CUST-100764,East,Standard,Two Year,No,No,0.2313,Low Risk
+CUST-100765,North,Standard,Month-to-Month,Yes,Yes,0.5182,Medium Risk
+CUST-100766,East,Pro,One Year,No,No,0.366,Medium Risk
+CUST-100767,East,Standard,One Year,Yes,No,0.1909,Low Risk
+CUST-100768,Central,Pro,One Year,No,No,0.136,Low Risk
+CUST-100769,West,Basic,Two Year,Yes,No,0.1867,Low Risk
+CUST-100770,Central,Basic,Month-to-Month,Yes,Yes,0.562,Medium Risk
+CUST-100771,West,Standard,Month-to-Month,Yes,Yes,0.6475,Medium Risk
+CUST-100772,East,Standard,Two Year,No,No,0.243,Low Risk
+CUST-100773,West,Basic,Two Year,No,No,0.1746,Low Risk
+CUST-100774,North,Pro,Two Year,No,No,0.1057,Low Risk
+CUST-100775,North,Standard,Month-to-Month,Yes,Yes,0.6777,High Risk
+CUST-100776,South,Standard,Month-to-Month,Yes,Yes,0.6225,Medium Risk
+CUST-100777,West,Pro,One Year,No,No,0.1935,Low Risk
+CUST-100778,North,Pro,One Year,No,No,0.1077,Low Risk
+CUST-100779,Central,Pro,One Year,No,No,0.1312,Low Risk
+CUST-100780,South,Standard,One Year,Yes,No,0.3544,Medium Risk
+CUST-100781,North,Standard,Month-to-Month,Yes,Yes,0.5257,Medium Risk
+CUST-100782,West,Basic,Two Year,No,No,0.1671,Low Risk
+CUST-100783,North,Basic,Month-to-Month,No,Yes,0.5355,Medium Risk
+CUST-100784,Central,Basic,Two Year,No,No,0.2125,Low Risk
+CUST-100785,East,Basic,Month-to-Month,Yes,Yes,0.6094,Medium Risk
+CUST-100786,North,Standard,Two Year,Yes,No,0.2632,Low Risk
+CUST-100787,Central,Pro,Month-to-Month,No,Yes,0.6752,High Risk
+CUST-100788,North,Basic,Month-to-Month,Yes,No,0.4877,Medium Risk
+CUST-100789,North,Basic,One Year,No,No,0.235,Low Risk
+CUST-100790,Central,Basic,Month-to-Month,No,Yes,0.6689,High Risk
+CUST-100791,Central,Pro,One Year,No,No,0.1703,Low Risk
+CUST-100792,South,Basic,One Year,No,No,0.2271,Low Risk
+CUST-100793,South,Basic,Month-to-Month,Yes,Yes,0.7813,High Risk
+CUST-100794,North,Basic,Month-to-Month,Yes,Yes,0.6444,Medium Risk
+CUST-100795,North,Pro,Month-to-Month,No,No,0.3277,Low Risk
+CUST-100796,East,Pro,Month-to-Month,Yes,Yes,0.6326,Medium Risk
+CUST-100797,South,Pro,Month-to-Month,Yes,Yes,0.6316,Medium Risk
+CUST-100798,West,Pro,Two Year,No,No,0.1281,Low Risk
+CUST-100799,East,Standard,Month-to-Month,No,Yes,0.5043,Medium Risk
+CUST-100800,West,Standard,Two Year,No,No,0.164,Low Risk
